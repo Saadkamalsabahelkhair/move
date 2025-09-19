@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="left">
+                    <div class="logo">
+                        <img 
+                        src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg" 
+                        alt="logo">
+                    </div>
+                    <ul class="links">
+                        <li>Movies</li>
+                        <li>Tv shows</li>
+                        <li>People</li>
+                        <li>More</li>
+                    </ul>
+                </div>
+                <div class="right">
+                    <ul class="icons-links">
+                        <li><i class="fa-solid fa-plus"></i></li>
+                        <li class="lang">Eg</li>
+                        <li>Login</li>
+                        <li>join TMDB</li>
+                        <li class="search"><i class="fa-solid fa-magnifying-glass"></i></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <div class="hero">
+        <div class="container">
+            <div class="hero-sec" id="hero-section">
+
+            </div>
+        </div>
+    </div>
+    <script>
+    const API_KEY = "cebf9ff2cb794c6d3d7f74a35ddca142";
+    const heroContainer = document.getElementById("hero-section");
+
+    // Get movie ID from URL
+    const params = new URLSearchParams(window.location.search);
+    const movieId = params.get("id");
+
+    if (movieId) {
+      fetch(`https://api.themoviedb.org/3/movie/${movieId}?api_key=${API_KEY}`)
+        .then(response => response.json())
+        .then(movie => {
+          const moveDiv = document.createElement("div");
+          moveDiv.classList.add("details");
+
+          moveDiv.innerHTML = `
+            <img src="https://image.tmdb.org/t/p/w300${movie.poster_path}" alt="${movie.title}"/>
+            <h1>${movie.title} (${movie.original_title})</h1>
+            <p><b><i class="fa-solid fa-language"></i> : </b> ${movie.original_language}</p>
+            <p><b>Description:</b> ${movie.overview}</p>
+            <p><b>Popularity:</b> ${movie.popularity}</p>
+            <p><b>Rating:</b> ${movie.vote_average} / 10 ⭐</p>
+            <p><b>Votes:</b> ${movie.vote_count} <i class="fa-solid fa-people-group"></i></p>
+            <a href="index.html">⬅ Back to Movies</a>
+          `;
+
+          heroContainer.appendChild(moveDiv);
+        })
+        .catch(error => console.error("Error fetching movie:", error));
+    } else {
+      heroContainer.innerHTML = "<p>No movie selected!</p>";
+    }
+  </script>
+</body>
+</html>

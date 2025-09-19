@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Movie Database(TMDB)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="left">
+                    <div class="logo">
+                        <img 
+                        src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg" 
+                        alt="logo">
+                    </div>
+                    <ul class="links">
+                        <li>Movies</li>
+                        <li>Tv shows</li>
+                        <li>People</li>
+                        <li>More</li>
+                    </ul>
+                </div>
+                <div class="right">
+                    <ul class="icons-links">
+                        <li><i class="fa-solid fa-plus"></i></li>
+                        <li class="lang">Eg</li>
+                        <li>Login</li>
+                        <li>join TMDB</li>
+                        <li class="search"><i class="fa-solid fa-magnifying-glass"></i></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <div class="search-bar">
+        <div class="container">
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i> 
+                <input type="text" placeholder="search for movie, tv show, person...">
+            </div>
+        </div>
+    </div>
+    <div class="movie-baner">
+            <div class="content">
+                <h1>Welcome.</h1>
+                <h2>Millions of movies, TV shows and people to discover. Explore now.</h2>
+                <div class="wrapper">
+                    <input type="text" placeholder="search for movie, tv show, person...">
+                    <button>search</button>
+                </div>
+            </div>
+    </div>
+    <section>
+        <div class="container">
+            <h3 class="section-header">Moves</h3>
+            <div class="moves" id="moves">
+                
+            </div>
+        </div>
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>

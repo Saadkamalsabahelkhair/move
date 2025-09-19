@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #333;
+}
+.container {
+    margin: 0 auto;
+    padding: 0 15px;
+}
+ul {
+    list-style: none;
+}
+@media (min-width:767px) {
+    .container {
+        max-width: 750px;
+    }
+}
+@media (min-width:992px) {
+    .container {
+        max-width: 970px;
+    }
+}
+@media (min-width:1200px) {
+    .container {
+        max-width: 1170px;
+    }
+}
+/* Navbar */
+header {
+    background-color: #032541;
+    color: white;
+    padding: 15px 0;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo img {
+    width: 150px;
+}
+.left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+@media (max-width:767px) {
+    .right,
+    .left ul {
+        display: none;
+    }
+}
+.links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.links li {
+    font-weight: bold;
+}
+.icons-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.icons-links .lang {
+    border: 2px solid white;
+    padding: 6px;
+    border-radius: 5px;
+}
+.icons-links i {
+    font-size: 18px;
+}
+.icons-links .search {
+    background: linear-gradient(to left, #8ecda1, #05b4e2);
+    color: transparent;
+    background-clip: text;
+}
+/* search-bar */
+.search-bar {
+    background-color: #ffffff;
+    color: black;
+    height: 44px;
+    padding: 15px 0;
+}
+.search-bar .search {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.search-bar .search input {
+    background-color: none;
+    border: none;
+    width: 100%;
+    font-size: 18px;
+    outline: none;
+    font-style: italic;
+}
+/* movie-baner */
+.movie-baner {
+    width: 100%;
+    height: 320px;
+    background: linear-gradient(to left, #8ecda1, #05b4e2);
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.movie-baner .content {
+    margin: 0 200px;
+}
+@media (max-width:767px) {
+    .movie-baner .content {
+        margin: 0 10px;
+    }
+}
+.movie-baner .content .wrapper {
+    width: 100%;
+    position: relative;
+}
+.movie-baner .content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.movie-baner .content input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+}
+.movie-baner .content .wrapper button {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: linear-gradient(to left, #8ecda1, #05b4e2);
+    border: 0;
+    outline: 0;
+    padding: 12px;
+    font-size: 16px;
+    color: white;
+    border-radius: 20px;
+}
+.section-header {
+    padding: 10px 0;
+    color: white;
+}
+.moves {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.movie img {
+    border-radius: 5px;
+    flex-grow: 1;
+}
+.movie {
+  background: rgba(255, 255, 255, 0.1); /* transparent white overlay */
+  padding: 10px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px); /* applies blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  color: white;
+  margin: 10px;
+}
+
+@media (max-width:767px) {
+    .movie{
+        width: 100%;
+    }
+    .movie img {
+        width: 100%;
+    }
+}
+.movie p {
+    font-weight: bold;
+    font-size: 16px;
+    background: linear-gradient(to left, #8ecda1, #05b4e2);
+    color: transparent;
+    background-clip: text;
+}
+/* hero-section */
+.hero-sec {
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1); 
+    padding: 10px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+    color: white;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.hero-sec img {
+    width: 400px;
+    border-radius: 5px;
+}
+@media (max-width:767px) {
+    .hero-sec {
+        height: 100%;
+        flex-wrap: wrap;
+    }
+    .hero-sec img {
+        width: 100%;
+    }
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#description {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+a {
+    color: white;
+}
